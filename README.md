@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ayush Shukla 👋
 
-<!--
-**ayushshukla5753-cmd/ayushshukla5753-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE student at Babu Banarasi Das University, Lucknow (Class of 2028) with a growing focus on **data analytics** and **business intelligence**. I enjoy turning raw data into clear, decision-ready insights.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Languages and libraries:** Python, SQL, Pandas, NumPy
+- **BI and tools:** Power BI, Tableau, Microsoft Excel, PowerPoint, Git, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏅 Job simulations completed (Forage)
+- **Deloitte** – Data Analysis job simulation
+- **Tata** – Data Visualisation: Empowering Business with Effective Insights
+
+## 📊 Completed projects
+| Project | What it does | Tools |
+|---|---|---|
+| **HR Analytics Dashboard** ✅ | Analyzes employee attrition (1,470 employees, 16.1% attrition) by department, age, gender and job role with KPI visuals | Power BI |
+
+## 📫 Connect with me
+- LinkedIn: [Ayush Shukla](https://www.linkedin.com/in/ayush-shukla-92050a392)
+
+---
+⭐ Open to internships in data analytics. Feel free to reach out!
