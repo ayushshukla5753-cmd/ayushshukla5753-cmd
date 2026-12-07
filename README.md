@@ -9,7 +9,9 @@ B.Tech CSE student at Babu Banarasi Das University, Lucknow (Class of 2028) with
 ## 📊 Projects
 | Project | What it does | Tools |
 |---|---|---|
-| **[HR Analytics Dashboard](https://github.com/ayushshukla5753-cmd/hr-analytics-powerbi)** ✅ | Analyzes employee attrition (1,470 employees, 16.1% attrition) by department, age, gender, job role and tenure with KPI visuals | Power BI |
+| **[Airline Performance & Flight Delay Analysis](https://github.com/ayushshukla5753-cmd/airline-flight-delay-analysis)** | Analyzes 5.8 million US flight records (2015) to find delay patterns, top causes of delay and cancellation rates across 14 airlines | Python, Pandas, NumPy, Matplotlib |
+| **[Retail Sales & Profitability Analysis](https://github.com/ayushshukla5753-cmd/superstore-sales-sql-analysis)** | Analyzes 9,994 order line items (sales $2.30M, profit $286K, margin 12.47%) by category, segment and region, and shows that discounts of 30% and above cause losses | SQL (PostgreSQL) |
+| **[HR Analytics Dashboard](https://github.com/ayushshukla5753-cmd/hr-analytics-powerbi)** | Analyzes employee attrition (1,470 employees, 16.1% attrition) by department, age, gender, job role and tenure with KPI visuals | Power BI |
 
 ## 🏅 Job Simulations Completed (Forage)
 | Simulation | What I did | Tools |
